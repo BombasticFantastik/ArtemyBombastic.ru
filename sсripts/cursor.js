@@ -12,7 +12,6 @@ window.addEventListener('mousemove', (e) => {
 });
 
 
-
 window.addEventListener('mouseover', (e) => {
     if (e.target.matches('h1, h2, h3, p, a')) {
         cursor.className='text';

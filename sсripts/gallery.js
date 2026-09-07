@@ -36,8 +36,8 @@ function StackRandomFiles(image_names){
     i=0
     shuffle(image_names)
     image_names.forEach(img => {
-        
         const image_zone=document.getElementById('img'+i)
+        
         if(i%2==0){
             image_zone.style.transform=`translate(${GetRandomNumHorizontal(true)}px, ${GetRandomNumVertical()}px)`;
         }
@@ -54,7 +54,7 @@ function StackRandomFiles(image_names){
 }
 
 const main_content=document.getElementById('content-area') 
-image_names=['chio&osaka_jump','kagura&sakaki_jump','tomo&yomi_jump', 'zamn_bikinki','osaka_scream1','k-on_blackgirl1','mio2','mugi1','eng_with_k-on1']
+image_names=['k-on_some1','chio&osaka_jump','kagura&sakaki_jump','tomo&yomi_jump', 'zamn_bikinki','osaka_scream1','k-on_blackgirl1','mio2','mugi1','eng_with_k-on1','k-on_some2']
 
 main_content.addEventListener('click',async (event)=>{
     const gallery_button=event.target.closest('.gallery_button')
