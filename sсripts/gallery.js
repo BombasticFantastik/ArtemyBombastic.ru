@@ -54,7 +54,7 @@ function StackRandomFiles(image_names){
 }
 
 const main_content=document.getElementById('content-area') 
-image_names=['k-on_some1','chio&osaka_jump','kagura&sakaki_jump','tomo&yomi_jump', 'zamn_bikinki','osaka_scream1','k-on_blackgirl1','mio2','mugi1','eng_with_k-on1','k-on_some2']
+image_names=['k-on_some1','chio&osaka_jump','kagura&sakaki_jump','tomo&yomi_jump', 'zamn_bikinki','osaka_scream1','k-on_blackgirl1','mio2','mugi1','eng_with_k-on1','k-on_some2','kids1']
 
 main_content.addEventListener('click',async (event)=>{
     const gallery_button=event.target.closest('.gallery_button')
